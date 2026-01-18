@@ -1,6 +1,6 @@
 # empleados_app/modelos/gerente.py
 # Aquí importamos a la clase padre "Empleado" para poder heredar de ella
-from empleados_app.modelos.empleado import Empleado
+from modelos.empleado import Empleado
 
 class Gerente(Empleado):
     """Clase derivada que hereda de Empleado."""

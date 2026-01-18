@@ -1,5 +1,5 @@
 # empleados_app/servicios/nomina.py
-from empleados_app.modelos.empleado import Empleado
+from modelos.empleado import Empleado
 
 class SistemaNomina:
     def __init__(self):
